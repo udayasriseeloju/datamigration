@@ -64,7 +64,7 @@ email VARCHAR(100)
 
 INSERT INTO old_customers VALUES
 
-(1, 'Akanksha B', 'Hyderabad, Telangana', '9876543210', 'akanksha@mail.com'),
+(1, 'Akanksha B', 'Hyderabad, Telangana', '9876543210', 'udayasri@mail.com'),
 
 (2, 'Rahul Sharma', 'Pune, Maharashtra', '9988776655', 'rahul@mail.com'),
 
